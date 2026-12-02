@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Test output
+test-results/
+playwright-report/
+
+# Python / Blender caches
+__pycache__/
+*.pyc
+*.blend1
+
+# Reference photos are private modelling references (the aerial ones are all
+# rights reserved): keep only the source lists, which say where each came from.
+assets-src/reference-photos/**/*.jpg
+assets-src/reference-photos/**/*.jpeg
+assets-src/reference-photos/**/*.png
+assets-src/reference-photos/**/*.webp
+
+# Local settings and editor files
+.claude/settings.local.json
+.env
+.env.*
+.DS_Store
+Thumbs.db
